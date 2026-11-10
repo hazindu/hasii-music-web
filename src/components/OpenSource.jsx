@@ -1,4 +1,5 @@
 import { Github, FileText, Users, ArrowRight } from "lucide-react";
+import { CREATOR } from "../seo/data";
 
 const OpenSource = () => {
   return (
@@ -10,8 +11,17 @@ const OpenSource = () => {
               Open Source & Free
             </h2>
             <p className="text-slate-500 dark:text-slate-400 text-lg mb-8">
-              HasiiMusicBot is built in the open. We believe in transparent
-              development and community-driven improvements.
+              HasiiMusicBot is created and maintained by{" "}
+              <a
+                href={CREATOR.projectPage}
+                target="_blank"
+                rel="author noopener"
+                className="font-semibold text-brand-dark dark:text-white hover:text-brand-primary dark:hover:text-brand-primary transition-colors"
+              >
+                {CREATOR.name}
+              </a>{" "}
+              and built in the open. We believe in transparent development and
+              community-driven improvements.
             </p>
             <a
               href="https://github.com/hazindu/HasiiMusicBot"

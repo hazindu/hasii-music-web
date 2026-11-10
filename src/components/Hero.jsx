@@ -1,4 +1,5 @@
 import { ArrowRight, Terminal } from "lucide-react";
+import { CREATOR } from "../seo/data";
 
 const Hero = () => {
   return (
@@ -18,6 +19,9 @@ const Hero = () => {
           </div>
           
           <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-brand-dark dark:text-white mb-6 animate-slide-up leading-[1.1]">
+            <span className="block text-lg sm:text-xl font-semibold tracking-normal leading-normal text-slate-500 dark:text-slate-400 mb-4">
+              HasiiMusicBot &middot; Telegram Music Bot
+            </span>
             High-fidelity audio streaming for{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-primary to-indigo-400">
               Telegram.
@@ -52,6 +56,21 @@ const Hero = () => {
               View Commands
             </a>
           </div>
+
+          <p
+            className="mt-6 text-sm text-slate-500 dark:text-slate-400 animate-slide-up"
+            style={{ animationDelay: "0.25s" }}
+          >
+            Free &amp; open source &middot; Created by{" "}
+            <a
+              href={CREATOR.projectPage}
+              target="_blank"
+              rel="author noopener"
+              className="font-semibold text-brand-dark dark:text-white hover:text-brand-primary dark:hover:text-brand-primary transition-colors"
+            >
+              {CREATOR.name}
+            </a>
+          </p>
 
           <div
             className="mt-16 animate-fade-in"

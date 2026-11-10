@@ -21,6 +21,7 @@ const Navbar = () => {
     { name: "Features", href: "#features" },
     { name: "Stats", href: "#stats" },
     { name: "Commands", href: "#commands" },
+    { name: "FAQ", href: "#faq" },
   ];
 
   return (

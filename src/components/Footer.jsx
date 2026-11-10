@@ -1,5 +1,6 @@
 import { Github, MessageCircle, ExternalLink } from "lucide-react";
 import Logo from "./Logo";
+import { CREATOR } from "../seo/data";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -167,15 +168,17 @@ const Footer = () => {
         <div className="pt-8 mt-12 border-t border-brand-border dark:border-brand-border-dark">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-gray-500 dark:text-gray-400 text-sm text-center md:text-left">
-              © {currentYear} HasiiMusicBot. All rights reserved. Developed by{" "}
+              © 2025–{currentYear} HasiiMusicBot. All rights reserved. Created
+              and maintained by{" "}
               <a
-                href="https://github.com/hazindu"
+                href={CREATOR.projectPage}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="author noopener"
                 className="text-brand-primary font-medium hover:text-brand-secondary transition-colors"
               >
-                Hasindu
+                {CREATOR.name}
               </a>
+              .
             </p>
             <div className="flex items-center gap-6 text-sm text-gray-500 dark:text-gray-400"></div>
           </div>

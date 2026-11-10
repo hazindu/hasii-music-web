@@ -4,6 +4,7 @@ import Features from "./components/Features";
 import Commands from "./components/Commands";
 import Stats from "./components/Stats";
 import OpenSource from "./components/OpenSource";
+import FAQ from "./components/FAQ";
 import Footer from "./components/Footer";
 import FloatingCTA from "./components/FloatingCTA";
 
@@ -17,6 +18,7 @@ function App() {
         <Stats />
         <Commands />
         <OpenSource />
+        <FAQ />
       </main>
       <Footer />
       <FloatingCTA />
