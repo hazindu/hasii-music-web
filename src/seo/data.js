@@ -2,16 +2,16 @@
 // Plain JS (no JSX) so both the React app (FAQ section) and the build
 // plugin in scripts/seo-plugin.js can import it.
 
-export const SITE_URL = "https://hasiimusic.hasindunagolla.live";
+export const SITE_URL = "https://hasiimusic.hazindu.tech";
 
-// The creator. The @id matches the Person on www.hasindunagolla.live so
+// The creator. The @id matches the Person on www.hazindu.tech so
 // search engines can tell both sites describe the same person.
 export const CREATOR = {
-  id: "https://www.hasindunagolla.live/#person",
+  id: "https://www.hazindu.tech/#person",
   name: "Hasindu Nagolla",
   alternateNames: ["Hasindu Lakshan", "Hasindu Lakshan Nagolla"],
-  url: "https://www.hasindunagolla.live/",
-  projectPage: "https://www.hasindunagolla.live/hasiimusicbot",
+  url: "https://www.hazindu.tech/",
+  projectPage: "https://www.hazindu.tech/hasiimusicbot",
   sameAs: [
     "https://github.com/hazindu",
     "https://www.linkedin.com/in/hasindu-nagolla/",
